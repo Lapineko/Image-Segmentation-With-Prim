@@ -45,7 +45,7 @@ The following sample outputs are included in the repository under `ImageSegmenta
 Processing pipeline: `color image → grayscale conversion → pixel graph construction → region merging with Prim's algorithm by threshold → small region merging → black-and-white boundary map`
 
 - `Graph`: a graph represented as an adjacency list. It runs Prim's algorithm and maintains region lookup and merging in a union-find-like manner (`findRegion` / `mergeRegions`).
-- `PriorityQueue`: a hand-written binary heap priority queue that stores the edges pending processing in Prim's algorithm, dequeued from smallest to largest weight.
+- `PriorityQueue`: a hand-written binary heap priority queue that organizes the edges pending processing in Prim's algorithm by weight.
 - `ImageSegmentation`: handles grayscale conversion, variance and automatic threshold computation, edge weight calculation, image-to-graph conversion, region visualization, and small region merging.
 - `ImageSegmentationGUI`: the Swing interface and program entry point (the `main` method).
 
@@ -96,6 +96,15 @@ Image-Segmentation-With-Prim/
 │   │   ├── output_gray.jpg
 │   │   └── output_segmented.jpg
 │   └── ImageSegmentation.iml              # IntelliJ module configuration
+├── docs/
+│   └── i18n/
+│       ├── zh-TW.md                     # 正體中文
+│       ├── en.md                        # English
+│       ├── fr.md                        # Français
+│       ├── de.md                        # Deutsch
+│       ├── ja.md                        # 日本語
+│       ├── es.md                        # Español
+│       └── ko.md                        # 한국어
 ├── LICENSE
 └── README.md
 ```

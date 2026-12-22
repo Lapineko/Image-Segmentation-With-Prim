@@ -45,7 +45,7 @@ Les exemples de sortie ci-dessous sont inclus dans le dépôt, dans `ImageSegmen
 Chaîne de traitement : `image couleur → conversion en niveaux de gris → construction du graphe de pixels → fusion de régions avec l'algorithme de Prim selon le seuil → fusion des petites régions → carte de frontières en noir et blanc`
 
 - `Graph` : structure de graphe représentée par une liste d'adjacence. Elle exécute l'algorithme de Prim et gère la recherche et la fusion des régions à la manière d'une structure union-find (`findRegion` / `mergeRegions`).
-- `PriorityQueue` : file de priorité à tas binaire écrite à la main, qui stocke les arêtes en attente de traitement dans l'algorithme de Prim, défilées du plus petit au plus grand poids.
+- `PriorityQueue` : file de priorité à tas binaire écrite à la main, qui organise par poids les arêtes en attente de traitement dans l'algorithme de Prim.
 - `ImageSegmentation` : gère la conversion en niveaux de gris, le calcul de la variance et du seuil automatique, le calcul des poids des arêtes, la conversion image-graphe, la visualisation des régions et la fusion des petites régions.
 - `ImageSegmentationGUI` : l'interface Swing et le point d'entrée du programme (la méthode `main`).
 
@@ -96,6 +96,15 @@ Image-Segmentation-With-Prim/
 │   │   ├── output_gray.jpg
 │   │   └── output_segmented.jpg
 │   └── ImageSegmentation.iml              # Configuration du module IntelliJ
+├── docs/
+│   └── i18n/
+│       ├── zh-TW.md                     # 正體中文
+│       ├── en.md                        # English
+│       ├── fr.md                        # Français
+│       ├── de.md                        # Deutsch
+│       ├── ja.md                        # 日本語
+│       ├── es.md                        # Español
+│       └── ko.md                        # 한국어
 ├── LICENSE
 └── README.md
 ```

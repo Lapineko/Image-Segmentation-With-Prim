@@ -45,7 +45,7 @@
 處理流程：`彩色影像 → 灰階化 → 建立像素圖 → Prim 演算法依閾值合併區域 → 合併小區域 → 輸出黑白邊界圖`
 
 - `Graph`：以相鄰串列表示的圖結構，執行 Prim 演算法，並以類似併查集的方式維護區域的查詢與合併（`findRegion` / `mergeRegions`）。
-- `PriorityQueue`：手寫的二元堆積優先佇列，儲存 Prim 演算法待處理的邊，依權重由小到大出佇列。
+- `PriorityQueue`：手寫的二元堆積優先佇列，依權重組織 Prim 演算法待處理的邊。
 - `ImageSegmentation`：負責灰階轉換、變異數與自動閾值計算、邊權重計算、影像轉圖、區域視覺化與小區域合併。
 - `ImageSegmentationGUI`：Swing 圖形介面與程式進入點（`main` 方法）。
 
@@ -77,7 +77,7 @@ java -cp out ImageSegementation.ImageSegmentationGUI
 3. 點擊「开始分割」按鈕，介面會顯示灰階圖與分割結果圖。
 4. 分割完成後彈出統計對話框，顯示耗時、影像解析度、區域數量和平均區域大小；分割結果同時儲存為目前使用者桌面上的 `output_segmented.jpg`。
 
-介面文字為简体中文，各語言版本下按鈕名稱保持不變。
+介面文字為簡體中文，各語言版本下按鈕名稱保持不變。
 
 ## 專案結構
 
@@ -96,6 +96,15 @@ Image-Segmentation-With-Prim/
 │   │   ├── output_gray.jpg
 │   │   └── output_segmented.jpg
 │   └── ImageSegmentation.iml              # IntelliJ 模組設定
+├── docs/
+│   └── i18n/
+│       ├── zh-TW.md                     # 正體中文
+│       ├── en.md                        # English
+│       ├── fr.md                        # Français
+│       ├── de.md                        # Deutsch
+│       ├── ja.md                        # 日本語
+│       ├── es.md                        # Español
+│       └── ko.md                        # 한국어
 ├── LICENSE
 └── README.md
 ```

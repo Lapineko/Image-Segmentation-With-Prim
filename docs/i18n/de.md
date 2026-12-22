@@ -45,7 +45,7 @@ Die folgenden Beispielausgaben sind im Repository unter `ImageSegmentation/Outpu
 Verarbeitungskette: `Farbbild → Grauwertumwandlung → Pixelgraph-Erstellung → Regionszusammenführung mit dem Prim-Algorithmus nach Schwellenwert → Zusammenführung kleiner Regionen → Schwarz-Weiß-Grenzkarte`
 
 - `Graph`: eine als Adjazenzliste dargestellte Graphstruktur. Sie führt den Prim-Algorithmus aus und verwaltet das Finden und Zusammenführen von Regionen auf union-find-ähnliche Weise (`findRegion` / `mergeRegions`).
-- `PriorityQueue`: eine handgeschriebene Binärheap-Prioritätswarteschlange, die die in Prim's Algorithmus noch zu verarbeitenden Kanten speichert und sie vom kleinsten zum größten Gewicht ausgibt.
+- `PriorityQueue`: eine handgeschriebene Binärheap-Prioritätswarteschlange, die die im Prim-Algorithmus noch zu verarbeitenden Kanten nach Gewicht organisiert.
 - `ImageSegmentation`: zuständig für Grauwertumwandlung, Varianz- und automatische Schwellenwertberechnung, Kantengewichtsberechnung, Bild-zu-Graph-Umwandlung, Regionsvisualisierung und das Zusammenführen kleiner Regionen.
 - `ImageSegmentationGUI`: die Swing-Oberfläche und der Programmeinstieg (die `main`-Methode).
 
@@ -96,6 +96,15 @@ Image-Segmentation-With-Prim/
 │   │   ├── output_gray.jpg
 │   │   └── output_segmented.jpg
 │   └── ImageSegmentation.iml              # IntelliJ-Modulkonfiguration
+├── docs/
+│   └── i18n/
+│       ├── zh-TW.md                     # 正體中文
+│       ├── en.md                        # English
+│       ├── fr.md                        # Français
+│       ├── de.md                        # Deutsch
+│       ├── ja.md                        # 日本語
+│       ├── es.md                        # Español
+│       └── ko.md                        # 한국어
 ├── LICENSE
 └── README.md
 ```
@@ -108,4 +117,4 @@ Issues und Pull Requests sind willkommen. Dieses Projekt ist eine Studienarbeit;
 
 Dieses Projekt steht unter der Lizenz **MITNC-1.0 (MIT + No Claude)**, Copyright (c) 2024 Usamaruko.
 
-MITNC-1.0 fügt der MIT-Lizenz eine Einschränkung hinzu: Anthropic und seinen verbundenen Unternehmen wird keinerlei Lizenz oder Recht eingeräumt, und sie dürfen das Werk in keiner Weise nutzen. Alle durch die MIT-Lizenz gewährten Rechte, einschließlich der kommerziellen Nutzung, bleiben allen anderen Nutzern erhalten. Beachten Sie, dass MITNC-1.0 **keine** „nicht-kommerzielle" Lizenz ist und **keine** von der OSI anerkannte Open-Source-Lizenz. Die vollständigen Bedingungen finden Sie in [LICENSE](../../LICENSE).
+MITNC-1.0 fügt der MIT-Lizenz eine Einschränkung hinzu: Anthropic und seinen verbundenen Unternehmen wird keinerlei Lizenz oder Recht eingeräumt, und sie dürfen das Werk in keiner Weise nutzen. Alle durch die MIT-Lizenz gewährten Rechte, einschließlich der kommerziellen Nutzung, bleiben allen anderen Nutzern erhalten. Beachten Sie, dass MITNC-1.0 **keine** „nicht-kommerzielle“ Lizenz ist und **keine** von der OSI anerkannte Open-Source-Lizenz. Die vollständigen Bedingungen finden Sie in [LICENSE](../../LICENSE).

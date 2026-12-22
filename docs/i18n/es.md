@@ -45,7 +45,7 @@ Las siguientes salidas de ejemplo están incluidas en el repositorio, en `ImageS
 Cadena de procesamiento: `imagen en color → conversión a escala de grises → construcción del grafo de píxeles → fusión de regiones con el algoritmo de Prim según el umbral → fusión de regiones pequeñas → mapa de fronteras en blanco y negro`
 
 - `Graph`: estructura de grafo representada como lista de adyacencia. Ejecuta el algoritmo de Prim y gestiona la búsqueda y fusión de regiones de forma similar a una estructura union-find (`findRegion` / `mergeRegions`).
-- `PriorityQueue`: cola de prioridad de montículo binario escrita a mano, que almacena las aristas pendientes de procesar en el algoritmo de Prim, extrayéndolas de menor a mayor peso.
+- `PriorityQueue`: cola de prioridad de montículo binario escrita a mano, que organiza por peso las aristas pendientes de procesar en el algoritmo de Prim.
 - `ImageSegmentation`: se encarga de la conversión a escala de grises, el cálculo de la varianza y del umbral automático, el cálculo de los pesos de las aristas, la conversión de imagen a grafo, la visualización de regiones y la fusión de regiones pequeñas.
 - `ImageSegmentationGUI`: la interfaz Swing y el punto de entrada del programa (el método `main`).
 
@@ -96,6 +96,15 @@ Image-Segmentation-With-Prim/
 │   │   ├── output_gray.jpg
 │   │   └── output_segmented.jpg
 │   └── ImageSegmentation.iml              # Configuración del módulo de IntelliJ
+├── docs/
+│   └── i18n/
+│       ├── zh-TW.md                     # 正體中文
+│       ├── en.md                        # English
+│       ├── fr.md                        # Français
+│       ├── de.md                        # Deutsch
+│       ├── ja.md                        # 日本語
+│       ├── es.md                        # Español
+│       └── ko.md                        # 한국어
 ├── LICENSE
 └── README.md
 ```

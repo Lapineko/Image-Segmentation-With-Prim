@@ -1,6 +1,6 @@
 # Image Segmentation with Prim
 
-Prim の最小全域木アルゴリズムに基づく画像セグメンテーションの Java デスクトップツール——データ構造コースの課題プロジェクトです。
+Prim の最小全域木アルゴリズムに基づく画像セグメンテーションの Java デスクトップツールで、データ構造コースの課題プロジェクトです。
 
 <p>
   <img src="https://img.shields.io/badge/License-MITNC--1.0-blue.svg" alt="License: MITNC-1.0">
@@ -45,7 +45,7 @@ Swing のグラフィカルインターフェースが付属しており、画�
 処理の流れ：`カラー画像 → グレースケール化 → ピクセルグラフの構築 → Prim アルゴリズムによるしきい値での領域統合 → 小領域の統合 → 白黒境界図の出力`
 
 - `Graph`：隣接リストで表現したグラフ構造です。Prim アルゴリズムを実行し、Union-Find に似た方法で領域の検索と統合を管理します（`findRegion` / `mergeRegions`）。
-- `PriorityQueue`：手書きの二分ヒープによる優先度付きキューで、Prim アルゴリズムで処理待ちのエッジを格納し、重みの小さい順に取り出します。
+- `PriorityQueue`：手書きの二分ヒープによる優先度付きキューで、Prim アルゴリズムの処理待ちエッジを重み順に整理します。
 - `ImageSegmentation`：グレースケール変換、分散と自動しきい値の計算、エッジ重みの計算、画像からグラフへの変換、領域の可視化、小領域の統合を担当します。
 - `ImageSegmentationGUI`：Swing のインターフェースとプログラムのエントリーポイント（`main` メソッド）です。
 
@@ -96,6 +96,15 @@ Image-Segmentation-With-Prim/
 │   │   ├── output_gray.jpg
 │   │   └── output_segmented.jpg
 │   └── ImageSegmentation.iml              # IntelliJ モジュール設定
+├── docs/
+│   └── i18n/
+│       ├── zh-TW.md                     # 正體中文
+│       ├── en.md                        # English
+│       ├── fr.md                        # Français
+│       ├── de.md                        # Deutsch
+│       ├── ja.md                        # 日本語
+│       ├── es.md                        # Español
+│       └── ko.md                        # 한국어
 ├── LICENSE
 └── README.md
 ```

@@ -45,7 +45,7 @@
 处理流程：`彩色图像 → 灰度化 → 构建像素图 → Prim 算法按阈值合并区域 → 合并小区域 → 输出黑白边界图`
 
 - `Graph`：以邻接表表示的图结构，执行 Prim 算法，并用类似并查集的方式维护区域的查找与合并（`findRegion` / `mergeRegions`）。
-- `PriorityQueue`：手写的二叉堆优先队列，存储 Prim 算法待处理的边，按权重从小到大出队。
+- `PriorityQueue`：手写的二叉堆优先队列，按权重组织 Prim 算法待处理的边。
 - `ImageSegmentation`：负责灰度转换、方差与自动阈值计算、边权重计算、图像转图、区域可视化与小区域合并。
 - `ImageSegmentationGUI`：Swing 图形界面与程序入口（`main` 方法）。
 
@@ -96,6 +96,15 @@ Image-Segmentation-With-Prim/
 │   │   ├── output_gray.jpg
 │   │   └── output_segmented.jpg
 │   └── ImageSegmentation.iml              # IntelliJ 模块配置
+├── docs/
+│   └── i18n/
+│       ├── zh-TW.md                     # 正體中文
+│       ├── en.md                        # English
+│       ├── fr.md                        # Français
+│       ├── de.md                        # Deutsch
+│       ├── ja.md                        # 日本語
+│       ├── es.md                        # Español
+│       └── ko.md                        # 한국어
 ├── LICENSE
 └── README.md
 ```
